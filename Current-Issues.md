@@ -17,3 +17,5 @@ Camera Third/First Person C or Left Trigger to Goggle
 Run Left Shift or Right Trigger
 
 The Code is in the Level Blue Print which is the Default Third Person Map, I only added the Camera to make this a First/Third person Player.
+
+This is the project folder, it is 1.36 GB due to having the Free Animal Pack installed: https://LightWizzard.com/misc/Trinary-University/Changeling.zip
