@@ -20,4 +20,11 @@ The Code is in the Level Blue Print which is the Default Third Person Map, I onl
 
 This is the project folder, it is 1.36 GB due to having the Free Animal Pack installed: https://LightWizzard.com/misc/Trinary-University/Changeling.zip
 
-This is done using Blueprints, this is a snap shot of the nodes.
+This is done using Blueprints, these are snapshots of the nodes.
+
+![ChangeCharacter](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/ChangeCharacter.png)
+
+![Female](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/Female.png)
+
+![Male](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/Male.png)
+
