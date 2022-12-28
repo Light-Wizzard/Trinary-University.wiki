@@ -24,6 +24,8 @@ This is done using Blueprints, these are snapshots of the nodes.
 
 ![ChangeCharacter](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/ChangeCharacter.png)
 
+[Download image](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/ChangeCharacter.png)
+
 ![Female](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/Female.png)
 
 ![Male](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/Male.png)
