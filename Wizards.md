@@ -6,10 +6,10 @@
 
 Sir Isaac Newton was one of the greatest Wizards
 
-* [Opticks](http://lightwizzard.com/books/opticks)
+* [Opticks](http://lightwizzard.com/books/opticks/)
 * [Mathematical Philosophy](http://lightwizzard.com/books/mathematical.philosophy/)
-* [Observations upon the prophecies](http://lightwizzard.com/books/observations.upon.the.prophecies)
-* [The Chronology of Ancient Kingdoms](http://lightwizzard.com/books/the.chronology.of.ancient.kingdoms)
+* [Observations upon the prophecies](http://lightwizzard.com/books/observations.upon.the.prophecies/)
+* [The Chronology of Ancient Kingdoms](http://lightwizzard.com/books/the.chronology.of.ancient.kingdoms/)
 
 I write about them
 
