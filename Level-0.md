@@ -1,0 +1,6 @@
+# Level 0
+
+1.
+Welcome to Trinary University
+This is a Simulation of Trinary University, based on "The Principles of Trinary Universe", written by the same person who wrote this Simulator, my name is Jeffrey Scott Flesher, I sign my name Flesh, and go by that term. This Simulator uses Unreal Engine, which is a Game Engine, and Physics Simulator, but this Simulation is based on the Science of Johannas Kepler, Sir Issac Newton, Nikola Tesla, the Torah, and the Bible, in my time, which I was born on 14 January 1961, the Science of this period of time, from 1900 till present day, only Einstein was taught in School due to the fact that Newton's work was released to public domain around the same time, and religious people ban Newton for proving that Jesus Christ was inserted into the Torah during the fourth Century, as such, few know anything about this science. The University is based on teaching concepts without using Theories, which is not a way of explaining a fact, but the opposite of what a fact is, which is the truth. Read the Writing on the Wall, you will find a Speaker that will use a Text-to-Speach computer voice to read it for you but read along because the words I use, are not always spelled the way you think they should be. 
+Do you believe in the God that Newton said was the Force of Gravity in all his Equations? Yes No
