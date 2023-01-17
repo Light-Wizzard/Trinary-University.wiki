@@ -6,6 +6,8 @@ I plan on asking 66 questions, and 792 files and that is just for Level 1, thus 
 
 I need to find a way to search for the Asset, like get all actors class, it did not seem to work for finding this type of asset, as it is, I will have to make 792 if statements.
 
+I need a way to get from the name to the wave asset.
+
 The Metasound Source looks like this
 
 ![MMS](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/MSS.png)
