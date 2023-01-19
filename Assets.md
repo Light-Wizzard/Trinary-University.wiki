@@ -15,4 +15,4 @@ The Metasound Source looks like this
 The Blueprint code looks like this
 ![MMS](https://github.com/Light-Wizzard/Trinary-University/blob/main/images/PlayMSS-Update.png)
 
-
+The only option I have at this time is to make an Array and access it.
